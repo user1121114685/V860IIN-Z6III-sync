@@ -1,0 +1,7 @@
+* text=auto
+.gitattributes text eol=lf
+.gitignore text eol=lf
+*.fri -text
+*.py text eol=lf
+*.md text eol=lf
+LICENSE text eol=lf
